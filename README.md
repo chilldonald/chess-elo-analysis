@@ -56,7 +56,7 @@
 Клонировать репозиторий:
 
 ```bash
-git clone https://github.com/<chilldonald>/chess-elo-analysis.git
+git clone https://github.com/chilldonald/chess-elo-analysis.git
 cd chess-elo-analysis
 ```
 
